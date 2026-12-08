@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>📚 Task Manager</h2>
+
+            <nav>
+                <a href="#" class="active">🏠 Dashboard</a>
+                <a href="#">📋 My Tasks</a>
+                <a href="#">✅ Completed</a>
+            </nav>
+
+            <p class="sidebar-footer">Student Workspace</p>
+        </aside>
+
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1>Student Dashboard</h1>
+                    <p>Manage your university assignments easily.</p>
+                </div>
+                <div class="profile">👨‍🎓 Student</div>
+            </header>
+
+            <section class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Tasks</h3>
+                    <h2 id="pendingTasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed Tasks</h3>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+
+            </section>
+
+            <section class="task-section">
+
+                <h2>Add New Assignment</h2>
+
+                <form id="taskForm">
+
+                    <input
+                        type="text"
+                        id="taskTitle"
+                        placeholder="Enter assignment title"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="taskDescription"
+                        placeholder="Enter description"
+                    >
+
+                    <input
+                        type="date"
+                        id="taskDeadline"
+                        required
+                    >
+
+                    <button type="submit">+ Add Task</button>
+
+                </form>
+
+            </section>
+
+            <section class="task-section">
+
+                <h2>My Assignments</h2>
+
+                <div id="taskList">
+                    <p>No tasks added yet.</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
